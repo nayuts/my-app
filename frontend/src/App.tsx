@@ -21,10 +21,8 @@ export function App() {
 
   return (
     <div style={{ padding: "20px" }}>
-      <h1>家事記録アプリ</h1>
-      
-      <h2>サーバーメッセージ：</h2>
-      <p style={{ fontSize: "20px", color: "blue", fontWeight: "bold" }}>
+      <h1>サーバーメッセージ：</h1>
+      <p style={{ fontSize: "50px", color: "blue", fontWeight: "bold" }}>
         {message}
       </p>
     </div>

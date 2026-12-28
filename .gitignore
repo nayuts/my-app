@@ -1,3 +1,5 @@
 CLAUDE.md
 .DS_Store
 memo/
+node_modules/
+.env

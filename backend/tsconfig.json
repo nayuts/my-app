@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "sourceMap": true,
+
+    "esModuleInterop": true,
+
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+
+
+    
+  },
+
+
+  "exclude": [
+    "node_modules",
+    "prisma7.config.ts"]
+}
